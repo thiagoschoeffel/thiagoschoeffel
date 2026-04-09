@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Thiago Schoeffel 👋
 
-<!--
-**thiagoschoeffel/thiagoschoeffel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full-Stack Developer with 15+ years of experience building reliable and scalable web solutions.
+🌱 Currently at **Agrotools**, working on agribusiness applications with geospatial data, cloud computing and microservices.
 
-Here are some ideas to get you started:
+**🛠️ Main stack:**
+- Back-end: `.NET` · `.NET Framework` · `PHP` · `Laravel` · `CodeIgniter`
+- Front-end: `Vue 3` · `JavaScript` · `Inertia.js`
+- Databases: `PostgreSQL` · `PostGIS` · `MySQL` · `SQL Server`
+- DevOps/Cloud: `Docker` · `Kubernetes` · `Azure DevOps` · `Azure LogicApps` · `CI/CD`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Santa Catarina, Brazil
+🌐 [thiagoschoeffel.com.br](https://thiagoschoeffel.com.br)
